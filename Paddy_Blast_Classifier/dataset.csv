@@ -1,0 +1,701 @@
+Humidity,Leaf_Wetness_Hours,Temperature,Rainfall_Days,Variety,Risk_Level
+71.1,8.5,36.0,2,Basmati-370,Medium
+95.9,12.4,34.8,2,Basmati-370,High
+86.5,7.1,29.6,0,Swarna,Medium
+80.7,14.0,25.6,5,Basmati-370,High
+61.7,11.4,29.5,1,Basmati-370,Low
+61.7,10.3,32.1,7,Sahbhagi Dhan,Low
+57.5,5.6,20.1,1,IR-64,Low
+92.2,14.3,25.4,4,Swarna,High
+80.8,15.0,33.1,6,Sahbhagi Dhan,Low
+85.4,7.7,24.9,1,Basmati-370,High
+55.9,6.9,28.3,3,Basmati-370,Medium
+96.7,9.1,28.6,1,Swarna,High
+90.8,8.6,21.3,4,IR-64,Medium
+64.1,9.4,24.5,7,Swarna,Medium
+62.8,4.9,24.0,1,Sahbhagi Dhan,Low
+62.9,6.8,18.5,3,Swarna,Low
+68.1,6.6,18.4,0,Basmati-370,Low
+77.6,12.1,33.0,6,Sahbhagi Dhan,Low
+73.6,13.0,22.9,4,Basmati-370,High
+67.5,4.6,27.3,0,IR-64,Low
+81.3,9.7,23.4,0,Basmati-370,High
+61.0,5.7,34.9,0,Basmati-370,Low
+67.6,7.9,22.7,2,Swarna,Medium
+70.8,12.4,25.7,6,Basmati-370,High
+74.6,9.8,33.7,7,Sahbhagi Dhan,Low
+88.8,12.6,33.2,5,Sahbhagi Dhan,Medium
+63.6,10.8,21.3,6,IR-64,Low
+77.1,9.8,32.4,2,Sahbhagi Dhan,Low
+80.5,11.7,26.2,5,Swarna,High
+57.0,14.9,26.7,6,IR-64,Medium
+81.1,6.4,20.4,0,Sahbhagi Dhan,Low
+62.3,7.9,19.5,4,Swarna,Low
+57.8,8.1,31.1,5,Sahbhagi Dhan,Low
+95.8,9.9,26.9,3,Sahbhagi Dhan,Medium
+96.5,9.7,25.9,3,Basmati-370,High
+89.8,11.5,31.1,1,Sahbhagi Dhan,Medium
+68.1,13.0,31.8,5,Sahbhagi Dhan,Low
+59.2,7.6,20.9,4,Swarna,Low
+84.4,11.2,29.0,7,Swarna,Medium
+73.9,9.5,20.4,2,Basmati-370,Medium
+60.2,4.9,31.5,0,Sahbhagi Dhan,Low
+76.3,9.3,29.8,1,Basmati-370,Medium
+56.5,8.2,35.2,3,Sahbhagi Dhan,Low
+94.1,7.1,19.2,2,IR-64,Low
+66.1,11.0,19.0,2,IR-64,Low
+83.5,11.5,23.1,0,Basmati-370,Medium
+68.4,10.3,22.7,7,Basmati-370,Medium
+77.4,11.5,22.4,7,Basmati-370,High
+78.5,11.6,34.3,5,Swarna,Medium
+62.9,9.0,22.5,3,Swarna,Medium
+96.7,15.2,22.9,7,Swarna,High
+88.3,15.1,31.7,4,Basmati-370,High
+95.4,13.4,26.1,7,Sahbhagi Dhan,Medium
+93.5,8.5,32.0,2,IR-64,Medium
+80.7,4.9,19.2,0,Basmati-370,Medium
+94.6,10.1,26.8,4,Swarna,High
+58.8,9.3,18.6,5,Swarna,Medium
+63.4,12.0,19.1,3,Basmati-370,High
+56.9,8.2,34.3,5,Basmati-370,Medium
+69.0,8.6,20.5,2,Swarna,Low
+71.7,9.7,27.6,4,Sahbhagi Dhan,Medium
+66.7,11.7,25.4,4,Swarna,Medium
+90.6,16.3,24.3,4,Swarna,High
+70.3,7.2,34.2,2,Basmati-370,Low
+67.1,7.0,18.4,2,Sahbhagi Dhan,Low
+78.3,13.1,29.9,5,Swarna,High
+61.1,8.2,35.3,1,Swarna,Low
+89.5,15.6,28.1,5,IR-64,High
+58.2,9.1,34.9,3,Basmati-370,Medium
+97.4,8.3,18.9,0,IR-64,Low
+88.2,12.2,25.5,4,IR-64,Medium
+63.5,9.2,22.7,1,Swarna,Medium
+55.2,7.3,31.2,0,Basmati-370,Medium
+90.1,10.1,35.7,1,Sahbhagi Dhan,Low
+85.4,15.1,22.6,7,Swarna,High
+86.3,15.3,29.8,7,Sahbhagi Dhan,High
+88.2,15.2,21.6,6,Sahbhagi Dhan,High
+58.2,12.1,28.2,7,Basmati-370,High
+70.4,10.0,26.4,5,IR-64,Medium
+60.0,11.2,35.5,7,Basmati-370,Medium
+92.1,12.4,29.0,2,Sahbhagi Dhan,Medium
+81.8,8.9,24.3,4,Swarna,High
+69.2,11.0,20.1,5,Sahbhagi Dhan,Low
+57.7,5.0,20.7,0,Swarna,Low
+68.4,10.9,22.1,6,Swarna,Medium
+69.0,13.5,22.5,6,Basmati-370,Medium
+86.4,12.7,33.3,6,Sahbhagi Dhan,High
+82.4,7.9,28.1,0,IR-64,Medium
+93.2,5.9,27.4,0,Sahbhagi Dhan,Low
+75.3,8.7,20.1,0,Sahbhagi Dhan,Low
+60.1,7.3,33.5,0,IR-64,Low
+85.7,16.6,31.0,6,Basmati-370,High
+87.7,11.8,19.2,6,Sahbhagi Dhan,Medium
+79.1,8.7,30.7,1,Sahbhagi Dhan,Low
+88.2,12.3,27.8,5,Swarna,High
+76.2,13.3,19.5,4,Sahbhagi Dhan,Low
+77.5,12.1,26.2,7,IR-64,Medium
+73.4,12.5,26.7,7,Swarna,Medium
+56.1,8.3,21.0,2,Basmati-370,Medium
+59.6,10.5,35.0,6,Swarna,Low
+56.4,6.2,33.3,2,IR-64,Low
+82.4,11.7,30.0,5,IR-64,High
+68.5,12.3,26.3,5,Swarna,Medium
+76.9,6.7,25.4,2,Basmati-370,Medium
+94.0,13.2,29.7,6,Swarna,High
+65.7,6.5,27.8,2,Basmati-370,Medium
+72.6,14.3,19.1,7,Swarna,Medium
+87.5,5.9,27.2,1,IR-64,Medium
+64.8,10.2,32.5,7,Sahbhagi Dhan,Low
+58.3,8.7,26.3,3,Sahbhagi Dhan,Low
+67.5,13.9,18.9,6,Basmati-370,High
+61.9,10.2,32.2,6,Basmati-370,Medium
+95.0,10.5,21.6,4,Basmati-370,High
+89.7,12.1,22.7,0,IR-64,Medium
+82.2,7.0,21.0,3,Swarna,Medium
+92.5,7.7,23.9,5,IR-64,Medium
+89.6,13.4,31.6,6,Sahbhagi Dhan,High
+63.0,6.6,27.3,2,Basmati-370,High
+93.4,8.7,21.7,3,Swarna,Medium
+78.2,11.7,33.8,4,Sahbhagi Dhan,Low
+89.7,12.4,33.8,5,Sahbhagi Dhan,Medium
+93.5,7.6,33.7,0,Sahbhagi Dhan,Low
+68.7,4.1,22.3,0,IR-64,Low
+59.7,10.5,26.1,4,Basmati-370,High
+64.8,10.5,35.7,4,Sahbhagi Dhan,Low
+73.4,8.3,31.9,2,Basmati-370,Medium
+90.2,16.3,18.5,6,IR-64,Medium
+92.0,6.4,19.2,0,Sahbhagi Dhan,Low
+55.3,6.1,26.4,5,IR-64,Medium
+77.0,8.1,34.4,3,IR-64,Low
+72.9,10.4,27.7,5,Basmati-370,Medium
+64.6,7.6,27.0,1,Sahbhagi Dhan,Low
+60.2,6.2,19.9,1,IR-64,Low
+69.5,10.3,29.8,4,Sahbhagi Dhan,Medium
+95.5,7.7,32.8,2,Basmati-370,Medium
+68.9,10.3,24.8,1,IR-64,Low
+77.3,7.2,32.0,0,Basmati-370,Medium
+85.2,13.8,35.4,5,Sahbhagi Dhan,Medium
+70.6,11.0,21.7,5,Sahbhagi Dhan,Low
+96.8,12.7,27.4,4,Basmati-370,High
+96.4,14.3,23.2,6,Swarna,High
+65.8,11.6,32.3,6,IR-64,Medium
+76.4,10.7,28.4,3,Sahbhagi Dhan,Medium
+67.9,12.1,29.4,4,Sahbhagi Dhan,Medium
+67.2,11.9,32.4,7,IR-64,Medium
+56.6,9.2,25.1,3,Basmati-370,Medium
+81.2,12.4,34.5,7,Basmati-370,High
+76.6,14.4,27.6,6,Basmati-370,High
+57.2,7.2,20.8,4,Swarna,Medium
+67.0,15.1,30.5,7,Swarna,Medium
+94.1,11.4,32.3,4,Sahbhagi Dhan,Low
+65.3,6.4,23.7,4,Basmati-370,Medium
+61.2,10.6,33.4,6,IR-64,Medium
+76.0,8.0,34.3,3,Sahbhagi Dhan,Low
+97.4,12.8,23.0,3,IR-64,Medium
+65.4,7.9,35.7,4,Sahbhagi Dhan,Low
+83.9,7.7,20.5,1,Swarna,Low
+87.7,5.8,21.6,2,Sahbhagi Dhan,Medium
+65.2,9.7,21.3,6,Swarna,Medium
+86.3,4.7,34.1,2,Sahbhagi Dhan,Low
+70.8,5.1,29.8,2,Basmati-370,Medium
+82.2,11.4,20.7,3,IR-64,Medium
+82.2,11.4,25.9,3,Basmati-370,High
+78.0,9.0,29.1,1,Sahbhagi Dhan,Low
+58.9,5.4,19.5,2,Sahbhagi Dhan,Low
+90.9,9.8,33.9,2,Sahbhagi Dhan,Low
+68.8,9.5,32.5,4,Swarna,Medium
+63.0,6.0,27.1,3,IR-64,Medium
+56.8,10.2,35.4,2,IR-64,Low
+80.4,12.9,25.5,5,Sahbhagi Dhan,Medium
+84.1,8.2,35.7,1,Sahbhagi Dhan,Low
+55.7,10.6,30.0,7,Swarna,Medium
+77.0,11.3,29.4,5,Basmati-370,High
+64.7,5.8,21.0,5,Basmati-370,Medium
+82.7,12.2,33.9,7,IR-64,High
+62.5,9.0,25.7,6,Swarna,Medium
+84.7,10.2,20.9,6,Sahbhagi Dhan,Medium
+71.6,7.1,18.2,1,IR-64,Low
+95.3,15.9,28.1,5,Swarna,High
+60.9,8.8,27.5,2,Basmati-370,Medium
+69.7,7.7,30.9,3,Swarna,Low
+59.9,7.8,34.0,1,Basmati-370,Low
+94.8,14.4,19.4,4,Swarna,High
+92.7,15.4,31.2,7,IR-64,High
+66.1,10.1,21.4,5,Basmati-370,Medium
+83.4,7.3,33.4,1,IR-64,Low
+90.1,9.8,32.7,0,IR-64,Low
+78.9,8.3,27.7,0,Basmati-370,Medium
+77.8,13.4,30.8,6,Basmati-370,High
+65.4,12.6,23.7,7,Sahbhagi Dhan,Medium
+59.0,10.1,26.5,3,Sahbhagi Dhan,Medium
+93.6,9.0,32.8,2,Sahbhagi Dhan,Low
+93.7,13.4,26.3,3,IR-64,Medium
+82.2,10.3,24.4,3,IR-64,Medium
+69.6,13.0,26.9,3,Sahbhagi Dhan,Medium
+70.0,10.3,32.9,7,IR-64,Medium
+86.2,13.7,24.0,3,IR-64,Medium
+93.6,11.9,21.1,4,Basmati-370,Medium
+93.1,12.2,30.8,7,Basmati-370,High
+88.5,10.1,32.9,4,IR-64,Medium
+82.6,12.1,19.8,7,Sahbhagi Dhan,Low
+58.6,10.9,22.3,6,Swarna,High
+62.0,7.9,20.6,1,Sahbhagi Dhan,Low
+93.6,7.5,24.3,0,Swarna,Medium
+81.1,9.7,26.1,3,Sahbhagi Dhan,Medium
+55.4,14.1,31.5,6,Basmati-370,High
+59.4,10.1,29.7,1,IR-64,Low
+83.5,8.8,29.2,0,IR-64,Medium
+55.2,9.2,24.3,5,Basmati-370,Medium
+61.9,7.8,33.1,2,Swarna,Low
+78.6,11.5,26.5,4,Swarna,Medium
+84.8,9.4,35.6,5,Swarna,Medium
+83.0,12.2,29.4,7,Basmati-370,High
+64.6,3.0,20.3,0,Swarna,Low
+85.6,12.3,30.2,5,Basmati-370,High
+65.2,9.1,23.9,2,Sahbhagi Dhan,Low
+69.0,10.0,30.4,6,Sahbhagi Dhan,Low
+87.1,11.3,19.3,0,Basmati-370,Medium
+82.9,8.9,21.1,5,IR-64,Medium
+91.5,8.4,33.4,4,Sahbhagi Dhan,Medium
+83.3,11.1,22.1,4,Swarna,High
+79.4,10.3,33.1,1,Basmati-370,Low
+59.0,12.8,23.0,5,Swarna,High
+70.8,8.0,29.6,3,Swarna,Medium
+66.4,12.2,30.5,5,IR-64,Medium
+65.5,10.6,27.2,6,Swarna,High
+96.8,8.6,23.5,0,IR-64,Medium
+71.9,8.7,21.8,0,Sahbhagi Dhan,Low
+93.4,14.2,18.6,6,Basmati-370,High
+82.1,8.1,23.5,5,Swarna,High
+89.2,15.5,29.8,6,Basmati-370,High
+76.6,11.5,34.9,2,Swarna,Low
+79.8,11.2,33.7,7,Basmati-370,Medium
+76.2,12.3,31.8,6,Swarna,High
+63.4,10.1,32.2,4,Swarna,Low
+86.1,12.8,30.0,6,Swarna,High
+67.1,5.5,22.7,0,Swarna,Medium
+56.0,7.1,34.3,4,Swarna,Low
+82.8,7.8,30.1,0,Swarna,Low
+62.6,9.3,28.1,1,Swarna,Medium
+95.4,12.0,20.0,3,Swarna,High
+96.0,8.1,26.0,0,Swarna,Medium
+94.3,13.1,26.3,4,Basmati-370,High
+70.9,1.9,33.6,1,IR-64,Low
+55.7,8.0,27.8,0,Swarna,Medium
+94.9,6.7,24.8,2,IR-64,Medium
+73.4,10.5,35.6,6,Swarna,Low
+96.6,8.8,20.0,3,Swarna,High
+96.4,6.3,25.6,0,Basmati-370,Medium
+91.7,11.6,18.8,1,Sahbhagi Dhan,Low
+67.7,7.1,31.3,2,Sahbhagi Dhan,Low
+71.6,11.1,34.5,5,Basmati-370,Medium
+91.6,9.1,23.0,1,IR-64,Medium
+68.6,11.8,33.5,6,Sahbhagi Dhan,Low
+62.3,7.0,23.3,1,Basmati-370,Medium
+78.9,6.3,34.4,2,Basmati-370,Medium
+95.3,11.5,31.6,1,Sahbhagi Dhan,Medium
+84.9,8.4,32.5,2,IR-64,Low
+79.5,4.4,18.3,0,Basmati-370,Low
+59.2,10.0,35.3,7,Swarna,Medium
+81.4,12.1,31.1,2,IR-64,Medium
+97.6,12.1,23.5,2,IR-64,High
+61.0,7.5,32.9,3,Sahbhagi Dhan,Low
+77.3,8.1,23.1,2,Sahbhagi Dhan,Medium
+92.7,9.4,33.7,2,Swarna,Medium
+86.9,15.8,20.0,5,Basmati-370,High
+85.0,13.7,30.7,7,Sahbhagi Dhan,High
+85.2,8.9,27.7,0,Sahbhagi Dhan,Medium
+70.5,13.1,19.7,6,IR-64,Medium
+67.6,9.2,22.4,3,Sahbhagi Dhan,Medium
+89.8,11.4,18.2,5,Sahbhagi Dhan,Medium
+89.8,10.8,26.4,4,Sahbhagi Dhan,Medium
+92.3,13.3,23.4,7,Sahbhagi Dhan,High
+94.3,8.7,28.8,0,IR-64,Medium
+77.0,8.8,23.4,0,Swarna,Medium
+76.6,10.2,23.4,4,Swarna,High
+89.3,14.0,31.4,6,Basmati-370,High
+82.9,9.1,18.9,2,Sahbhagi Dhan,Low
+85.2,11.7,34.3,5,IR-64,Medium
+89.2,5.0,33.3,1,Basmati-370,Medium
+93.3,12.6,30.0,3,Basmati-370,High
+69.5,8.2,28.7,1,Swarna,Medium
+71.2,11.7,34.1,4,IR-64,Low
+59.0,1.0,21.3,0,IR-64,Low
+79.9,16.0,19.4,6,IR-64,Medium
+56.5,5.4,22.3,0,Swarna,Low
+75.0,11.5,32.3,3,Swarna,Medium
+78.3,5.4,18.6,0,Swarna,Low
+67.3,7.8,28.5,0,Swarna,Low
+80.4,7.6,35.9,3,Swarna,Low
+56.3,8.0,33.4,5,Sahbhagi Dhan,Low
+56.6,13.1,27.4,5,Sahbhagi Dhan,Medium
+90.4,10.2,19.1,3,IR-64,Medium
+70.5,11.5,33.0,6,Basmati-370,Medium
+60.5,10.6,28.8,4,IR-64,Medium
+77.5,13.3,20.1,7,Basmati-370,High
+88.1,8.5,19.7,0,Swarna,Low
+64.3,11.3,34.4,6,Basmati-370,High
+81.8,12.6,30.0,0,IR-64,Medium
+58.7,10.7,32.9,7,IR-64,Medium
+57.2,9.0,33.8,4,Basmati-370,Medium
+77.8,13.0,28.3,5,Sahbhagi Dhan,High
+78.2,13.9,27.3,6,Swarna,High
+82.4,11.6,25.7,2,Swarna,High
+86.2,10.8,23.7,2,IR-64,Medium
+97.0,11.6,25.8,7,Sahbhagi Dhan,High
+77.2,12.0,31.9,2,Basmati-370,Medium
+68.9,7.9,28.8,5,Swarna,Medium
+89.2,13.8,34.1,7,Sahbhagi Dhan,Medium
+66.6,8.5,26.0,5,Swarna,Medium
+73.9,9.8,28.9,4,Sahbhagi Dhan,Medium
+58.4,6.5,29.4,0,Sahbhagi Dhan,Low
+56.1,9.1,28.7,4,IR-64,Medium
+96.4,12.6,30.6,4,Swarna,High
+90.9,15.2,22.3,5,Basmati-370,High
+84.9,13.8,27.2,7,IR-64,High
+72.6,11.4,19.9,7,IR-64,Low
+62.5,9.5,24.9,2,Basmati-370,High
+61.7,9.2,26.8,1,IR-64,Low
+65.8,4.0,29.7,0,Sahbhagi Dhan,Low
+78.6,12.2,35.1,5,Sahbhagi Dhan,Low
+85.7,10.9,28.8,2,Swarna,Medium
+83.4,11.5,31.4,6,Swarna,Medium
+67.0,10.0,27.1,1,Basmati-370,Low
+96.1,9.3,29.4,1,Swarna,Medium
+86.7,11.9,19.3,5,Sahbhagi Dhan,Medium
+78.8,9.3,22.6,3,Basmati-370,High
+81.3,7.7,24.5,0,Basmati-370,Medium
+73.0,5.5,26.5,1,Swarna,Low
+65.7,7.1,18.8,5,Sahbhagi Dhan,Low
+70.3,13.5,20.5,5,Basmati-370,High
+87.6,7.9,23.0,2,Sahbhagi Dhan,Medium
+55.6,7.9,35.5,6,Sahbhagi Dhan,Low
+60.0,3.8,24.0,3,Sahbhagi Dhan,Low
+57.0,4.5,26.7,0,Swarna,Medium
+56.8,8.0,21.5,7,IR-64,Medium
+91.8,14.6,29.0,4,IR-64,High
+85.3,14.2,23.1,6,Basmati-370,High
+75.4,10.1,21.7,6,Sahbhagi Dhan,Medium
+59.2,11.8,27.3,2,Swarna,Medium
+76.1,14.2,18.1,7,Sahbhagi Dhan,Medium
+75.4,7.3,18.1,1,Sahbhagi Dhan,Low
+62.4,1.9,21.9,1,Swarna,Low
+73.7,13.1,18.7,2,IR-64,Low
+72.1,7.7,19.9,5,Sahbhagi Dhan,Low
+81.5,5.1,24.1,1,Sahbhagi Dhan,Low
+82.3,11.9,32.4,3,IR-64,Low
+56.9,10.6,28.3,0,Swarna,Medium
+71.1,13.9,27.2,6,Basmati-370,High
+81.9,13.1,23.3,6,IR-64,High
+76.6,10.6,34.8,3,Basmati-370,Medium
+91.8,15.2,25.1,7,Basmati-370,High
+83.3,10.1,19.6,1,IR-64,Low
+62.0,10.9,29.1,6,Sahbhagi Dhan,Medium
+58.0,8.8,20.0,4,Basmati-370,Medium
+82.6,12.6,24.2,7,Basmati-370,High
+56.1,4.2,27.1,0,Swarna,Low
+80.2,7.1,33.7,0,Sahbhagi Dhan,Low
+95.4,9.6,26.9,6,Basmati-370,High
+79.7,8.8,30.6,2,Swarna,Medium
+71.7,9.9,35.9,7,Sahbhagi Dhan,Low
+82.7,9.8,20.4,6,IR-64,Low
+74.7,8.9,22.9,2,IR-64,Medium
+78.5,14.5,25.1,6,Swarna,High
+95.5,13.5,25.6,4,IR-64,High
+71.6,8.7,25.4,7,Basmati-370,High
+96.3,10.4,34.3,5,Sahbhagi Dhan,Medium
+93.9,10.6,30.9,0,Basmati-370,Medium
+63.4,8.5,28.9,6,Basmati-370,Medium
+58.0,8.2,23.6,4,IR-64,Medium
+59.3,8.4,32.8,2,Basmati-370,Medium
+55.8,5.1,35.2,2,IR-64,Low
+59.1,6.1,32.8,0,Sahbhagi Dhan,Low
+84.4,7.4,18.0,3,Sahbhagi Dhan,Low
+58.1,8.8,29.5,6,Basmati-370,Medium
+68.7,12.2,18.9,7,Swarna,Medium
+91.3,6.0,22.6,1,IR-64,Medium
+56.0,8.0,19.1,2,IR-64,Medium
+90.0,13.3,28.9,7,Basmati-370,High
+67.1,12.6,30.4,7,IR-64,Medium
+60.1,10.0,20.1,5,IR-64,Medium
+85.0,15.6,24.9,7,Swarna,High
+82.0,12.9,26.2,7,Swarna,High
+92.7,11.3,24.6,5,Basmati-370,High
+86.6,9.8,20.2,2,Swarna,High
+89.5,14.3,25.5,7,Basmati-370,High
+67.1,8.8,31.5,3,Sahbhagi Dhan,Low
+62.6,8.4,19.3,3,Basmati-370,Medium
+87.3,9.6,19.4,4,Sahbhagi Dhan,Medium
+89.7,10.6,24.4,5,Basmati-370,High
+97.6,9.0,35.0,4,IR-64,Low
+72.7,14.0,30.0,5,Swarna,High
+71.0,8.6,30.2,6,Sahbhagi Dhan,Low
+88.4,11.1,24.5,6,Basmati-370,High
+69.7,10.2,28.7,7,Swarna,Medium
+95.0,11.3,18.2,1,Basmati-370,Medium
+91.9,12.2,29.4,6,Swarna,High
+73.4,10.3,34.4,1,Swarna,Medium
+87.3,11.0,29.0,6,Basmati-370,High
+87.4,8.7,33.7,0,Sahbhagi Dhan,Low
+59.4,8.5,31.0,6,Sahbhagi Dhan,Low
+93.8,15.8,20.2,4,IR-64,High
+76.7,6.4,34.2,2,Swarna,Low
+90.5,14.0,19.2,7,IR-64,Medium
+68.8,10.8,27.6,4,IR-64,Medium
+93.5,10.9,20.6,2,Basmati-370,High
+71.7,8.7,18.2,3,Basmati-370,Medium
+55.5,8.2,25.6,4,Basmati-370,Medium
+93.9,10.9,23.3,3,Swarna,High
+58.9,6.3,26.7,1,Basmati-370,Low
+68.7,9.3,28.4,1,Basmati-370,Medium
+95.9,13.3,18.8,0,Swarna,Medium
+95.9,12.0,20.2,6,Swarna,High
+79.7,7.6,28.1,4,Sahbhagi Dhan,Medium
+82.2,9.7,24.2,3,Basmati-370,Medium
+74.3,13.7,31.1,2,Basmati-370,Medium
+67.6,5.7,29.7,1,Basmati-370,Medium
+69.1,14.2,33.2,6,Sahbhagi Dhan,Low
+83.9,12.0,30.5,1,Basmati-370,Medium
+87.4,8.5,25.7,2,Sahbhagi Dhan,Low
+89.0,13.7,30.1,6,IR-64,High
+89.0,15.8,23.0,6,Sahbhagi Dhan,High
+58.9,7.3,23.5,3,IR-64,Low
+76.3,9.0,32.2,3,Basmati-370,Medium
+57.5,7.4,26.0,4,IR-64,Medium
+78.6,8.3,32.4,4,Sahbhagi Dhan,Low
+74.0,9.3,32.8,5,Swarna,Medium
+93.2,11.1,33.4,7,IR-64,Medium
+70.1,10.4,34.5,5,IR-64,Low
+60.0,4.5,25.8,0,Basmati-370,Low
+61.1,7.3,23.7,1,Sahbhagi Dhan,Low
+87.7,7.9,28.5,4,IR-64,Medium
+81.6,10.5,24.7,3,IR-64,Medium
+59.3,9.0,28.8,2,IR-64,Low
+58.6,4.0,30.7,3,IR-64,Low
+85.1,9.5,30.4,1,Swarna,Medium
+58.1,11.8,24.7,5,Sahbhagi Dhan,Medium
+90.3,8.1,21.0,3,Basmati-370,Medium
+85.4,16.3,25.7,7,Basmati-370,High
+58.5,6.7,20.6,0,Swarna,Low
+58.6,5.2,34.0,1,Sahbhagi Dhan,Low
+97.4,12.4,24.2,5,IR-64,High
+71.1,12.9,20.8,7,Swarna,High
+70.9,8.4,18.5,2,Sahbhagi Dhan,Low
+90.0,13.0,29.6,5,IR-64,High
+95.7,11.2,29.5,6,Swarna,High
+97.4,14.2,24.1,7,Sahbhagi Dhan,High
+87.4,10.3,19.3,7,Basmati-370,High
+71.2,6.7,25.4,0,Basmati-370,Medium
+58.6,4.8,23.6,1,Sahbhagi Dhan,Low
+88.4,8.2,30.2,2,Basmati-370,High
+79.0,10.0,28.9,0,Sahbhagi Dhan,Low
+73.2,12.7,24.6,5,IR-64,Medium
+94.0,9.9,21.9,0,Sahbhagi Dhan,Low
+59.8,8.7,35.8,7,IR-64,Medium
+76.2,7.4,26.2,1,Swarna,Low
+55.5,10.9,30.4,4,Sahbhagi Dhan,Low
+75.2,7.5,20.5,0,Swarna,Low
+57.4,14.6,26.7,6,Basmati-370,High
+60.1,6.8,18.5,0,IR-64,Low
+60.1,9.9,27.1,5,Sahbhagi Dhan,Medium
+82.9,10.7,35.4,5,Swarna,Medium
+87.1,9.8,24.9,2,IR-64,Medium
+80.1,10.8,18.7,5,IR-64,Medium
+96.4,12.4,18.6,3,Basmati-370,High
+71.1,9.5,25.0,1,Basmati-370,Low
+67.3,5.7,20.9,1,IR-64,Low
+92.3,8.7,18.4,4,IR-64,Medium
+64.6,5.5,31.6,4,Sahbhagi Dhan,Low
+96.4,10.6,26.3,1,IR-64,Medium
+55.5,7.6,23.2,6,Sahbhagi Dhan,Low
+96.7,7.4,34.2,4,IR-64,Medium
+56.9,7.9,20.1,2,Basmati-370,Medium
+93.3,17.1,35.2,5,Sahbhagi Dhan,Medium
+77.7,8.1,23.7,1,Swarna,Medium
+97.7,15.6,34.0,7,Basmati-370,High
+58.2,8.8,28.9,4,Sahbhagi Dhan,Low
+78.8,8.0,32.9,1,Sahbhagi Dhan,Low
+96.7,12.9,35.7,3,Swarna,High
+77.5,6.8,23.2,0,Sahbhagi Dhan,Low
+82.1,11.8,35.3,5,IR-64,Medium
+84.9,9.3,25.0,1,Swarna,Medium
+74.5,5.8,24.9,0,Basmati-370,Medium
+82.0,12.5,24.1,4,Basmati-370,High
+80.1,7.3,27.7,0,IR-64,Medium
+93.7,10.7,20.8,5,Basmati-370,High
+57.0,7.5,28.0,1,Sahbhagi Dhan,Low
+67.1,6.9,27.8,3,Sahbhagi Dhan,Low
+95.9,13.1,31.7,6,IR-64,High
+93.3,11.4,33.0,4,Basmati-370,Medium
+74.6,10.0,25.9,1,Basmati-370,Medium
+81.7,12.2,23.4,5,IR-64,Medium
+66.9,9.3,22.7,4,Swarna,Medium
+63.1,9.3,21.5,2,Basmati-370,Medium
+74.9,10.0,19.0,0,Swarna,Low
+70.2,12.1,24.2,6,Basmati-370,High
+80.1,11.1,22.9,5,Basmati-370,High
+58.3,4.6,35.4,2,Basmati-370,Medium
+96.9,11.7,28.0,7,Basmati-370,High
+97.4,9.1,24.3,1,Sahbhagi Dhan,Medium
+85.0,8.9,28.4,3,Swarna,High
+78.1,9.9,20.5,4,Swarna,Medium
+68.3,6.8,26.0,0,Basmati-370,Low
+90.0,12.3,29.3,4,Basmati-370,High
+84.4,12.0,26.8,6,Swarna,High
+62.0,7.8,25.2,1,Sahbhagi Dhan,Low
+94.2,11.7,35.9,4,IR-64,Medium
+90.4,4.5,33.8,0,IR-64,Low
+95.8,7.7,29.2,1,Swarna,Medium
+86.2,10.6,28.2,4,Basmati-370,High
+81.4,7.4,29.2,3,Basmati-370,Medium
+73.0,11.7,21.6,5,Sahbhagi Dhan,Low
+95.1,12.6,25.1,1,IR-64,Medium
+92.2,14.5,18.7,5,Sahbhagi Dhan,Medium
+56.9,10.2,26.6,7,IR-64,Medium
+56.1,9.4,27.8,1,Swarna,Medium
+71.2,9.3,22.1,3,IR-64,Low
+89.9,11.2,35.4,5,Sahbhagi Dhan,Medium
+97.5,9.2,34.4,2,Sahbhagi Dhan,Low
+61.5,5.5,31.0,0,Sahbhagi Dhan,Low
+80.5,8.3,27.6,2,Swarna,Medium
+71.4,10.1,33.7,4,IR-64,Low
+96.7,11.4,20.4,3,IR-64,Medium
+91.2,9.9,32.2,2,Sahbhagi Dhan,Low
+91.0,10.1,20.2,1,IR-64,Medium
+75.2,12.4,32.3,4,Basmati-370,High
+72.8,11.7,23.0,4,Basmati-370,Medium
+66.8,5.0,33.8,2,Basmati-370,Low
+57.4,5.6,35.0,7,IR-64,Low
+92.2,11.8,20.7,2,Swarna,Medium
+90.0,10.6,26.3,7,Swarna,Medium
+98.0,10.7,35.7,3,Swarna,Medium
+97.9,6.7,26.7,0,Swarna,Medium
+78.9,5.3,33.5,2,Basmati-370,Medium
+88.1,13.5,28.6,6,Basmati-370,High
+95.6,15.3,24.8,7,Sahbhagi Dhan,High
+91.5,8.8,23.1,2,IR-64,Medium
+65.6,4.8,21.7,5,IR-64,Low
+74.4,6.8,31.7,1,Swarna,Low
+60.6,11.0,25.0,6,Basmati-370,High
+96.0,10.1,27.2,6,Swarna,High
+81.1,13.0,26.9,7,Sahbhagi Dhan,High
+64.8,9.9,28.4,5,IR-64,Low
+83.9,12.6,33.6,5,IR-64,High
+81.6,10.8,35.7,4,Swarna,Medium
+70.4,9.8,25.3,7,Sahbhagi Dhan,Medium
+59.9,8.4,32.9,0,IR-64,Low
+83.9,8.3,31.8,1,Sahbhagi Dhan,Low
+77.4,9.4,28.3,3,Sahbhagi Dhan,Low
+88.2,10.6,35.2,6,Swarna,Medium
+77.4,8.6,21.6,3,Basmati-370,Medium
+91.6,8.2,20.0,2,Swarna,High
+78.7,8.6,33.4,2,Basmati-370,Medium
+79.1,13.1,25.9,3,Sahbhagi Dhan,Medium
+92.7,7.3,33.2,2,Basmati-370,Medium
+72.3,3.8,34.1,0,Sahbhagi Dhan,Low
+60.8,12.5,19.1,5,IR-64,Low
+56.2,6.7,33.9,2,IR-64,Low
+87.5,9.7,26.1,4,IR-64,Medium
+81.7,11.2,27.2,2,Swarna,High
+85.3,7.5,29.3,1,Swarna,Medium
+64.2,10.0,34.7,0,Sahbhagi Dhan,Low
+60.9,8.1,18.3,1,IR-64,Low
+55.6,5.4,26.6,1,Swarna,Medium
+70.1,13.9,30.4,4,IR-64,Medium
+80.4,6.4,31.0,0,Swarna,Medium
+71.9,8.4,30.5,0,Basmati-370,Low
+73.8,12.6,20.4,7,Basmati-370,High
+93.9,11.3,23.4,0,IR-64,Medium
+70.0,9.9,24.5,0,Sahbhagi Dhan,Low
+77.1,7.4,32.5,0,Swarna,Low
+88.7,9.6,23.0,4,Swarna,High
+72.1,9.3,21.8,2,Basmati-370,Medium
+81.7,11.3,35.2,7,Basmati-370,Medium
+92.1,13.3,18.2,1,Sahbhagi Dhan,Medium
+95.8,9.1,36.0,0,Sahbhagi Dhan,Low
+61.3,9.6,30.2,6,Sahbhagi Dhan,Medium
+94.8,10.6,32.9,2,IR-64,Medium
+76.2,6.0,23.3,2,Basmati-370,Medium
+66.1,5.2,18.3,1,IR-64,Low
+74.7,12.4,31.3,4,Basmati-370,High
+97.1,9.8,33.0,3,Basmati-370,High
+76.2,7.3,31.3,3,Swarna,Low
+69.1,9.2,20.6,2,Basmati-370,Medium
+82.2,13.6,31.6,5,Basmati-370,Medium
+65.3,11.4,31.8,5,IR-64,Medium
+58.3,8.6,29.9,1,Basmati-370,Medium
+60.5,6.6,31.8,3,IR-64,Low
+60.5,4.6,33.2,2,Sahbhagi Dhan,Low
+61.5,11.9,29.0,4,Basmati-370,High
+61.0,7.5,19.6,3,Basmati-370,Low
+82.6,8.7,26.8,2,IR-64,Medium
+62.8,10.3,19.4,2,Sahbhagi Dhan,Low
+69.9,7.9,25.3,0,Swarna,Low
+93.6,12.4,25.3,4,Sahbhagi Dhan,High
+75.4,11.6,19.2,0,IR-64,Low
+83.7,7.3,24.3,1,Sahbhagi Dhan,Low
+62.4,8.0,20.0,0,IR-64,Low
+63.3,10.6,32.5,6,IR-64,Low
+56.8,6.3,35.1,0,Swarna,Low
+62.3,13.4,19.3,6,Basmati-370,Medium
+67.0,9.7,35.2,3,IR-64,Medium
+62.6,10.8,27.4,5,IR-64,Medium
+58.8,12.9,23.4,7,Swarna,High
+60.2,10.2,19.4,7,IR-64,Medium
+74.8,6.9,27.0,2,Basmati-370,Medium
+63.9,9.1,32.3,7,Swarna,Low
+70.7,7.1,30.7,6,Basmati-370,Medium
+76.6,14.2,18.9,4,Basmati-370,Medium
+84.7,5.8,19.3,0,Swarna,Low
+56.7,9.5,25.3,6,IR-64,Medium
+89.4,10.6,23.3,4,Basmati-370,High
+82.0,11.9,22.2,5,Basmati-370,High
+58.5,12.4,23.1,7,Basmati-370,High
+92.6,13.8,32.5,5,Basmati-370,Medium
+94.6,12.5,34.7,7,Swarna,High
+57.6,5.5,25.3,0,Swarna,Low
+66.9,7.8,34.3,1,Sahbhagi Dhan,Low
+89.7,7.9,23.8,0,Sahbhagi Dhan,Low
+87.2,13.5,26.6,3,Basmati-370,High
+62.9,11.4,22.1,6,IR-64,Medium
+64.0,9.2,29.5,2,Basmati-370,Medium
+70.9,8.9,35.6,1,IR-64,Low
+75.8,9.6,28.9,0,Basmati-370,Medium
+81.6,10.9,24.4,4,Sahbhagi Dhan,Medium
+70.9,5.0,29.7,1,Sahbhagi Dhan,Low
+74.9,12.2,20.2,6,IR-64,Medium
+87.1,11.8,34.0,7,Basmati-370,High
+56.6,5.4,27.1,1,IR-64,Low
+65.9,12.5,26.1,7,Sahbhagi Dhan,Medium
+85.7,14.7,28.5,6,Basmati-370,High
+93.5,8.7,29.2,0,Basmati-370,Medium
+77.0,12.2,19.3,6,IR-64,Medium
+77.9,11.5,30.3,1,Swarna,Medium
+59.6,9.2,22.4,4,IR-64,Medium
+74.2,15.8,30.9,5,Sahbhagi Dhan,Medium
+77.9,9.3,32.8,1,Sahbhagi Dhan,Low
+65.4,7.1,32.5,6,Sahbhagi Dhan,Low
+66.6,11.5,27.9,5,Sahbhagi Dhan,Medium
+71.2,11.9,27.4,6,Sahbhagi Dhan,Medium
+55.9,11.1,20.6,4,Swarna,Medium
+68.8,12.3,32.0,6,Basmati-370,High
+64.1,6.1,22.9,0,IR-64,Low
+69.1,5.7,26.9,2,IR-64,Low
+60.1,10.5,23.1,7,Sahbhagi Dhan,Medium
+93.3,11.9,20.4,7,IR-64,Medium
+80.5,7.2,29.3,1,Sahbhagi Dhan,Low
+84.2,10.5,19.0,2,Swarna,Low
+88.9,15.9,31.5,6,Swarna,High
+76.4,10.9,23.7,4,Basmati-370,High
+58.7,4.2,18.0,1,Swarna,Low
+78.1,12.5,27.2,6,Swarna,High
+80.2,13.5,18.8,5,Basmati-370,High
+87.1,9.0,23.0,3,IR-64,Medium
+73.6,11.0,30.7,6,Sahbhagi Dhan,Medium
+60.5,7.5,19.1,2,Sahbhagi Dhan,Low
+67.2,5.7,33.1,1,IR-64,Low
+70.6,9.5,18.1,2,Basmati-370,Medium
+82.8,8.3,22.4,1,IR-64,Low
+79.5,12.6,31.3,6,Swarna,Medium
+70.3,5.0,23.7,0,Basmati-370,Low
+97.4,11.6,19.8,5,Basmati-370,High
+81.0,13.3,24.5,6,Basmati-370,High
+65.2,10.6,22.9,7,Sahbhagi Dhan,Low
+59.4,10.8,33.2,2,IR-64,Low
+61.6,7.4,23.6,3,Basmati-370,Medium
+65.6,9.0,32.2,3,Basmati-370,Medium
+61.9,10.8,34.1,4,Basmati-370,Medium
+63.0,4.1,25.8,1,IR-64,Low
+67.3,4.5,34.4,2,Sahbhagi Dhan,Low
+62.5,5.9,24.8,4,Swarna,Low
+93.6,12.6,35.4,2,Sahbhagi Dhan,Medium
+58.5,9.7,19.6,7,Basmati-370,Medium
+77.6,13.2,30.4,1,Sahbhagi Dhan,Low
+72.6,10.1,26.9,6,Sahbhagi Dhan,Low
+97.2,13.5,25.0,6,Swarna,High
+59.8,11.2,29.4,3,IR-64,Low
+72.1,15.2,30.7,6,IR-64,Medium
+96.7,17.3,18.1,6,Sahbhagi Dhan,Medium
+92.2,15.9,21.0,7,Sahbhagi Dhan,Medium
+90.1,10.5,30.8,0,IR-64,Medium
+66.1,9.8,30.0,3,IR-64,Medium
+62.3,10.5,35.4,4,Swarna,Medium
+83.8,10.3,31.7,5,Basmati-370,High
+95.0,7.2,35.1,0,Sahbhagi Dhan,Low
+78.9,10.3,30.6,4,IR-64,Medium
+79.6,7.9,23.4,1,Sahbhagi Dhan,Low
+67.0,5.7,19.9,0,Sahbhagi Dhan,Low
+88.1,14.5,32.1,7,IR-64,Medium
+63.0,11.0,29.6,4,Swarna,Medium
+68.9,7.6,18.9,1,Sahbhagi Dhan,Low
+73.3,12.1,24.5,3,Swarna,Medium
+76.8,8.6,35.2,5,IR-64,Medium
+65.4,6.7,27.0,1,Basmati-370,Medium
+59.9,8.8,25.8,6,Basmati-370,High
+81.3,5.4,26.2,2,Sahbhagi Dhan,Medium
+67.4,7.1,21.8,1,IR-64,Low
+80.0,8.1,24.6,1,Swarna,Medium
+61.6,12.7,24.7,5,Sahbhagi Dhan,Medium
+75.7,9.9,18.9,2,IR-64,Low
